@@ -1,0 +1,79 @@
+{
+  "size": [
+    1440,
+    2579
+  ],
+  "glass": {
+    "left": 440.40000000000003,
+    "top": 991.1,
+    "right": 1003.0,
+    "bottom": 1825.1999999999998,
+    "cx": 721.7,
+    "a": 281.3,
+    "b": 285.6,
+    "yTop": 1276.7,
+    "yBottom": 1539.6,
+    "n": 2.22,
+    "openTop": 1138.0,
+    "note": "straight sides between yTop and yBottom, superellipse ends |dx/a|^n + |dy/b|^n = 1; the shade covers the glass above its lip, rows below openTop are open everywhere"
+  },
+  "layers": [
+    {
+      "file": "sky_far.webp",
+      "role": "sky",
+      "bbox": [
+        686,
+        936,
+        1729,
+        1976
+      ],
+      "period": 1043
+    },
+    {
+      "file": "clouds_near.webp",
+      "role": "clouds",
+      "bbox": [
+        686,
+        936,
+        1729,
+        1976
+      ],
+      "period": 1043
+    },
+    {
+      "file": "plane.webp",
+      "role": "plane",
+      "bbox": [
+        528,
+        1360,
+        937,
+        1554
+      ],
+      "pivot": [
+        709.05,
+        1437.18
+      ],
+      "heading": -15.6
+    },
+    {
+      "file": "cabin.webp",
+      "role": "cabin",
+      "bbox": [
+        0,
+        0,
+        1440,
+        2579
+      ]
+    },
+    {
+      "file": "seat_right.webp",
+      "role": "seat",
+      "bbox": [
+        28,
+        827,
+        1440,
+        2579
+      ]
+    }
+  ]
+}
